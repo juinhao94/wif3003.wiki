@@ -1,4 +1,4 @@
-![](http://drive.google.com/uc?export=view&id=1G62-0LMHXD3ZGc1idF59jShmr5xdjRXb)
+![](https://1.bp.blogspot.com/-wO4ZRLL0IqE/XsTj67CrBxI/AAAAAAAADaI/mUBM9MUv8tYQ_lHpTdOCssXLNpTH8leTACK4BGAYYCw/s1600/Slide1.PNG)
 
 ***
 
