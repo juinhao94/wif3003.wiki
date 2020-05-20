@@ -1,1 +1,1 @@
-.
+For our project design, we use a flowchart and some instructions for reference. So each of the team members understands how the program works before they start to code.
