@@ -1,1 +1,16 @@
-In this page, we'll update our work progress from time to time.
+On this page, we'll update and track our work progress from time to time.
+
+**Interim Assessments (Week 9 & Week 12):** 
+1. Group/team formation, responsibility, and contribution of each member ✅
+2. Project Planning ✅
+3. Selection of development tool ✅
+4. Progress of project ✅
+5. Program design 
+6. Issues encountered and solutions
+7. Short Demo Video of the partially done program or at least the plan and progress (<1min)
+
+**Final Assessments (Week 14):** 
+1. Amir Zakwan - Nodes : [Date - Progress of code]
+2. Nancy Sharwini - Edges : [Date - Progress of code]
+3. Juin Hao - Timer : [Date - Progress of code]
+4. Ahmad Auf & Imran Shah - Input & Merging Code : [Date - Progress of code]
