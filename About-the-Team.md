@@ -4,10 +4,10 @@ Team Member : **Ahmad Auf Nasruddin**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: **Imran Shah Bin Mohd Nordin**<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;: **Nancy Sharwini Sebastian**<br><br>
 
-|      Names                | Student ID      | Responsibility        |
-| -------------             |:-------------:  | :------:              |
+|      Name                 | Student ID      | Responsibility        | Function/Method Description
+| -------------             |:-------------:  | :------:              | ------
 | Ahmad Auf Nasruddin       | 17068948/2      | Input & Merging Code  |
 | Amir Zakwan               | 17064716/1      | Nodes                 |
 | Imran Shah                | 17086626/2      | Input & Merging Code  |
 | Nancy Sharwini Sebastian  | 17154241/1      | Edges                 |
-| Wong Juin Hao             | 17170639/1      | Timer                 |
+| Wong Juin Hao             | 17170639/1      | Timer                 | - Able to calculate the elapsed time of the program execution time.<br>- Total elapsed time will be displayed (in mm:ss) after the game terminated/ended. |
