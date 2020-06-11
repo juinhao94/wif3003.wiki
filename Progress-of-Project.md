@@ -18,6 +18,6 @@ On this page, we'll update and track our work progress from time to time.
 
 3. Juin Hao - Timer :<br>
 07.06.2020 - Timer sample code obtained from internet sources<br>
-07.06.2020 - Stated with study of Timer functions in Java<br><br>
+07.06.2020 - Started with study of Timer functions in Java<br><br>
 
 4. Ahmad Auf & Imran Shah - Input & Merging Code : [Date - Progress of code]
