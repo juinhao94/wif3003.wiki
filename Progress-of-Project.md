@@ -11,6 +11,13 @@ On this page, we'll update and track our work progress from time to time.
 
 **Final Assessments (Week 14):** 
 1. Amir Zakwan - Nodes : [Date - Progress of code]
+
+
 2. Nancy Sharwini - Edges : [Date - Progress of code]
-3. Juin Hao - Timer : [Date - Progress of code]
+
+
+3. Juin Hao - Timer :
+07.06.2020 - Timer sample code obtained from internet sources
+07.06.2020 - Stated with study of Timer functions in Java
+
 4. Ahmad Auf & Imran Shah - Input & Merging Code : [Date - Progress of code]
