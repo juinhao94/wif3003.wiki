@@ -10,4 +10,4 @@ Team Member : **Ahmad Auf Nasruddin**<br>
 | Amir Zakwan               | 17064716/1      | Nodes                 |
 | Imran Shah                | 17086626/2      | Input & Merging Code  |
 | Nancy Sharwini Sebastian  | 17154241/1      | Edges                 |
-| Wong Juin Hao             | 17170639/1      | Timer                 | - Able to calculate the elapsed time of the program execution time.<br>- Total elapsed time will be displayed (in mm:ss) after the game terminated/ended. |
+| Wong Juin Hao             | 17170639/1      | Timer                 | - Able to determine the current time elapsed.<br>- Able to compute the time taken of the program execution.<br>- Total elapsed time will be displayed (in mm:ss) after the game terminated/ended. |
