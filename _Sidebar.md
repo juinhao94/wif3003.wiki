@@ -10,6 +10,6 @@
 * [Progress of Project](https://github.com/juinhao94/wif3003/wiki/Progress-of-Project)
 * [Program Design](https://github.com/juinhao94/wif3003/wiki/Program-Design)
 * [Issues Encountered and Solutions](https://github.com/juinhao94/wif3003/wiki/Issues-Encountered-and-Solutions)
-* [Demo Video](https://github.com/juinhao94/wif3003/wiki/Demo-Video)
+* [Final Video](https://github.com/juinhao94/wif3003/wiki/Demo-Video)
 
 
